@@ -1,5 +1,4 @@
-🎓 Software Engineer | AI & Deep Learning Enthusiast
+## Software Engineer | AI & Deep Learning
+Welcome to my GitHub profile. Practical solutions to real-world challenges are explored through machine learning, computer vision, and embedded systems.
 
-Welcome to my GitHub! I'm passionate about solving real-world problems using machine learning, computer vision, and embedded systems. Here you'll find a mix of software and hardware projects I've worked on during my academic journey and personal learning.
-
-
+A collection of software and hardware projects developed through academic work and independent learning is featured here. These projects reflect an ongoing interest in applying emerging technologies to practical problems.
